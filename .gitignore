@@ -1,0 +1,20 @@
+# 本地密钥与认证临时文件
+.ssh/
+.dsh_tmp/
+.dsh_tmp_node.txt
+
+# 临时截图与诊断脚本
+_tmp_*
+*.png
+
+# 备份 / 补丁工作目录
+_*backup*/
+workbuddy-*-backup-*/
+workbuddy-*-patched-*/
+dsh-purge-ports/
+*-backup-path.txt
+
+# 常见环境文件
+node_modules/
+.env
+.env.*
